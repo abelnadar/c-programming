@@ -1,0 +1,5 @@
+# depslib dependency file v1.0
+1753694670 source:d:\abel nadar\leap year\main.c
+	<stdio.h>
+	<stdlib.h>
+
